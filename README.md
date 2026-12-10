@@ -108,6 +108,92 @@ If you have a GLX Media Server at home, use the free app GLX Media Android TV. G
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+### 🔗 Its place in the GLX Media family
+
+| Program | Role |
+|---|---|
+| 💠 [GLX Media Server](https://github.com/Dreamdancer100/GLX-Media-Server) | Main program at home for every device in the house |
+| 🖥️ [GLX Media Windows](https://github.com/Dreamdancer100/GLX-Media-Windows) | free Windows window for the server |
+| 📺 [GLX Media Android TV](https://github.com/Dreamdancer100/GLX-Media-Android-TV) | free TV app when a server is running |
+| 📺 **GLX Media TV One** | everything in one app: GLX Media Server runs right inside the TV |
+
+GLX Media TV One carries the complete GLX Media Server and starts it on the TV itself. You get the same interface, the same library types and the same GLX Player as with a server, just without a PC, NAS server or cloud. On first start you choose "Without server: this TV only" or connect to a GLX Media Server in your home network.
+
+### 💽 Where the media comes from
+
+| Source | How |
+|---|---|
+| 🔌 **USB drive and USB stick** | plug into the TV, choose a folder |
+| 🗄️ **FritzBox NAS and other network drives (SMB)** | "Connect network drive": pick a device found in your home network or enter the address, then user and password as set in the FritzBox |
+| 🔄 **Re-read network drives** | picks up new files from the NAS |
+
+Videos from the NAS play directly with seeking, no copying first. Your files are only read, never changed. Libraries, covers and continue watching are kept with every app update.
+
+### 📚 A library like on the server
+
+- 🎬 **Library types:** movies, shows, music, audio plays and "Automatic", which detects the type per folder.
+- 🗂️ **Folder view** like on the disk, with main folders in the side menu.
+- 🖼️ **Covers:** picture from the folder, covers from music files, a video still for movies without a picture.
+- ⏱️ **Durations** and **audio conversion** right on the TV, ffmpeg is built in.
+- ⭐ Favourites, A–Z bar, search, tiles or list.
+
+### ▶️ GLX Player with VLC engine
+
+| Feature | What's included |
+|---|---|
+| 🎞️ **Engine** | libVLC: plays practically every format, including MKV with AC3 or DTS audio, converts AC3, DTS and TrueHD to PCM itself (important for Bluetooth speakers) |
+| 🔊 **Audio track and subtitles** | chosen right in the player |
+| 🔈 **Output** | device, speaker or Bluetooth |
+| 📍 **Marker** | set, jump to, delete |
+| 🔁 **Playback** | repeat and shuffle with one button, next and previous file |
+| 🎛️ **Control bar** | slim icons in your design, position, remaining and total time, top or bottom |
+
+- 🎮 **D-pad like Kodi:** left and right to seek, up and down jump 10 minutes.
+- ⏯️ **Continue watching** with a choice: continue, from the marker or from the start.
+- 🏠 **Continue watching on the Android TV home screen** (Google TV, GLX Launcher), with cover.
+- 📂 **"Open with"** for videos, music and HLS streams (`.m3u8`) from other apps.
+
+### 📱 Phone remote, no server needed
+
+- 📶 The box takes the commands itself. The phone opens the remote in the browser (for example in GLX Browser, Chrome, Edge, Firefox or Safari), or the GLX Remote app finds the box in your home network.
+- 🔢 **Pairing with a code:** the TV shows an 8-digit code that you type on the phone.
+- 🍏 **iPhone:** open the address in Safari, Share › "Add to Home Screen".
+- 🎛️ D-pad, touchpad, keyboard, playback keys and jumps to your libraries.
+
+### 📺 For every TV
+
+- 📐 **Size and margin** right in the app (default 80 % and 4 %).
+- ⌨️ **GLX keyboard** from GLX Explorer TV, made for the remote, with undo for 20 steps.
+- ✨ **Screensaver** after 0 to 30 minutes with your own looping video.
+- 🎨 **12 designs:** GLX Neon, Dark, Light, OLED, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver Shell, Contrast. Plus 10 icon sets.
+- 🧩 **Older 32-bit TVs too:** runs on armeabi-v7a and arm64-v8a. If a start crashes once, the app starts the built-in server in a simpler mode next time.
+- 🌍 German and English, built-in help.
+
+### 🔑 Trial, purchase, editions
+
+| | |
+|---|---|
+| 🧪 **Trial** | 14 days with all features. After that you can keep browsing, playback needs a licence. Nothing is deleted. |
+| 💶 **Price** | 19.99 euros once, no subscription |
+| 🔐 **Shop edition** | GLX token by e-mail, enter it under Settings › Licence. Own update from glx-tools.de with checksum. |
+| 🛒 **Google Play edition** | purchase directly through Google Play after the trial |
+| 📦 **Switching shop → Play** | the shop edition saves libraries, users, continue watching and settings as a picture under Pictures/GLX, the Play edition takes them over on first start. |
+
+### 📋 In short
+
+| | |
+|---|---|
+| 📺 System | Android TV or Google TV from Android 6, 32 or 64-bit |
+| 💽 Needs | a USB drive, USB stick or a NAS in your home network, for example on the FritzBox |
+| 🏡 Ideal for | parents, holiday homes, motorhomes and second TVs |
+| 🔀 With a server? | If a GLX Media Server runs at home, the free GLX Media Android TV app is enough |
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Android TV or Google TV

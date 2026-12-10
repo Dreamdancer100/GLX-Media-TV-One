@@ -108,6 +108,92 @@ Hast du zu Hause einen GLX Media Server, nimm die kostenlose App GLX Media Andro
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+### 🔗 Platz in der GLX Media Familie
+
+| Programm | Rolle |
+|---|---|
+| 💠 [GLX Media Server](https://github.com/Dreamdancer100/GLX-Media-Server) | Hauptprogramm zu Hause für alle Geräte im Haus |
+| 🖥️ [GLX Media Windows](https://github.com/Dreamdancer100/GLX-Media-Windows) | kostenloses Windows-Fenster für den Server |
+| 📺 [GLX Media Android TV](https://github.com/Dreamdancer100/GLX-Media-Android-TV) | kostenlose Fernseher-App, wenn ein Server läuft |
+| 📺 **GLX Media TV One** | alles in einer App: der GLX Media Server läuft direkt im Fernseher |
+
+GLX Media TV One bringt den kompletten GLX Media Server mit und startet ihn im Fernseher selbst. Du bekommst dieselbe Oberfläche, dieselben Bibliotheksarten und denselben GLX Player wie mit Server, nur eben ohne PC, NAS-Server oder Cloud. Beim ersten Start wählst du „Ohne Server: nur dieser Fernseher“ oder verbindest dich mit einem GLX Media Server im Heimnetz.
+
+### 💽 Woher die Medien kommen
+
+| Quelle | So geht es |
+|---|---|
+| 🔌 **USB-Festplatte und USB-Stick** | direkt am Fernseher anstecken, Ordner wählen |
+| 🗄️ **FritzBox-NAS und andere Netzlaufwerke (SMB)** | „Netzlaufwerk verbinden“: gefundene Geräte im Heimnetz anwählen oder Adresse eintragen, dann Benutzer und Passwort wie in der FritzBox |
+| 🔄 **Netzlaufwerke neu einlesen** | holt neue Dateien vom NAS |
+
+Videos vom NAS spielen direkt mit Spulen, ohne vorher kopiert zu werden. Deine Dateien werden nur gelesen, nie verändert. Bibliotheken, Cover und Weiterschauen bleiben bei jedem App-Update erhalten.
+
+### 📚 Mediathek wie beim Server
+
+- 🎬 **Bibliotheksarten:** Filme, Serien, Musik, Hörspiele und „Automatisch“, das die Art je Ordner selbst erkennt.
+- 🗂️ **Ansicht nach Ordnern** wie auf der Festplatte, mit Hauptordnern im Seitenmenü.
+- 🖼️ **Cover:** Bild aus dem Ordner, Cover aus Musikdateien, Standbild als Cover für Filme ohne Bild.
+- ⏱️ **Laufzeiten** und **Ton-Umwandlung** direkt auf dem Fernseher, ffmpeg ist eingebaut.
+- ⭐ Favoriten, A–Z-Leiste, Suche, Kacheln oder Liste.
+
+### ▶️ GLX Player mit VLC-Abspielmotor
+
+| Funktion | Was drin ist |
+|---|---|
+| 🎞️ **Abspielmotor** | libVLC: spielt praktisch jedes Format, auch MKV mit AC3- oder DTS-Ton, wandelt AC3, DTS und TrueHD selbst in PCM um (wichtig für Bluetooth-Lautsprecher) |
+| 🔊 **Tonspur und Untertitel** | direkt im Player wählbar |
+| 🔈 **Ausgabe** | Gerät, Lautsprecher oder Bluetooth |
+| 📍 **Marker** | setzen, anspringen, löschen |
+| 🔁 **Wiedergabe** | Wiederholen und Zufall mit einem Button, nächste und vorherige Datei |
+| 🎛️ **Bedienfeld** | schlanke Symbole im Design, Position, Restzeit, Gesamtlaufzeit, oben oder unten |
+
+- 🎮 **Steuerkreuz wie bei Kodi:** links und rechts spulen, hoch und runter springen 10 Minuten.
+- ⏯️ **Weiterschauen** mit Abfrage: weiter, ab dem Marker oder von Anfang an.
+- 🏠 **Weiterschauen auf der Startseite von Android TV** (Google TV, GLX Launcher), mit Cover.
+- 📂 **„Öffnen mit“** für Videos, Musik und HLS-Streams (`.m3u8`) aus anderen Apps.
+
+### 📱 Fernbedienung vom Handy, ohne Server
+
+- 📶 Die Box nimmt die Befehle selbst an. Das Handy öffnet die Fernbedienung im Browser (zum Beispiel im GLX Browser, Chrome, Edge, Firefox oder Safari), oder die GLX Remote App findet die Box im Heimnetz.
+- 🔢 **Koppeln mit Code:** Der Fernseher zeigt einen 8-stelligen Code, den du am Handy eintippst.
+- 🍏 **iPhone:** Adresse in Safari öffnen, Teilen › „Zum Home-Bildschirm“.
+- 🎛️ Steuerkreuz, Touchpad, Tastatur, Wiedergabe-Tasten und Sprünge zu deinen Bibliotheken.
+
+### 📺 Für jeden Fernseher
+
+- 📐 **Größe und Bildrand** direkt in der App (Standard 80 % und 4 %).
+- ⌨️ **GLX-Tastatur** aus GLX Explorer TV, gebaut für die Fernbedienung, mit Rückgängig für 20 Schritte.
+- ✨ **Bildschirmschoner** nach 0 bis 30 Minuten mit eigenem Video in Schleife.
+- 🎨 **12 Designs:** GLX Neon, Dunkel, Hell, OLED, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Kontrast. Dazu 10 Icon-Sets.
+- 🧩 **Auch ältere 32-Bit-Fernseher:** Läuft auf armeabi-v7a und arm64-v8a. Stürzt der Start einmal ab, startet die App den eingebauten Server beim nächsten Mal in einem einfacheren Modus.
+- 🌍 Deutsch und Englisch, Hilfe eingebaut.
+
+### 🔑 Testen, Kaufen, Fassungen
+
+| | |
+|---|---|
+| 🧪 **Test** | 14 Tage mit allen Funktionen. Danach kannst du weiter blättern, zum Abspielen brauchst du eine Lizenz. Es wird nichts gelöscht. |
+| 💶 **Preis** | einmalig 19,99 Euro, kein Abo |
+| 🔐 **Shop-Fassung** | GLX-Token per E-Mail, eintragen unter Einstellungen › Lizenz. Eigenes Update von glx-tools.de mit Prüfsumme. |
+| 🛒 **Google-Play-Fassung** | Kauf direkt über Google Play nach der Testzeit |
+| 📦 **Wechsel Shop → Play** | Die Shop-Fassung sichert Bibliotheken, Benutzer, Weiterschauen und Einstellungen als Bild unter Bilder/GLX, die Play-Fassung übernimmt sie beim ersten Start. |
+
+### 📋 Kurz und knapp
+
+| | |
+|---|---|
+| 📺 System | Android TV oder Google TV ab Android 6, 32 oder 64 Bit |
+| 💽 Braucht | USB-Festplatte, USB-Stick oder ein NAS im Heimnetz, zum Beispiel an der FritzBox |
+| 🏡 Ideal für | Eltern, Ferienwohnung, Wohnmobil und Zweitfernseher |
+| 🔀 Mit Server? | Läuft zu Hause ein GLX Media Server, reicht die kostenlose App GLX Media Android TV |
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Android TV oder Google TV
